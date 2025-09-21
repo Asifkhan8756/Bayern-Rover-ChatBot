@@ -1,0 +1,22 @@
+# Node & Build
+node_modules/
+dist/
+build/
+
+# Environment & Config
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Lock file (optional)
+package-lock.json

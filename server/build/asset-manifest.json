@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.660a247c.css",
+    "main.js": "/static/js/main.d0095863.js",
+    "static/media/banner.jpg": "/static/media/banner.5d4b19d788c619dff5c5.jpg",
+    "static/media/messagecomplete.mp3": "/static/media/messagecomplete.b412dd73331e59e6fee0.mp3",
+    "static/media/bavaria-map.png": "/static/media/bavaria-map.4605a8cd2f3f64556f4f.png",
+    "index.html": "/index.html",
+    "main.660a247c.css.map": "/static/css/main.660a247c.css.map",
+    "main.d0095863.js.map": "/static/js/main.d0095863.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.660a247c.css",
+    "static/js/main.d0095863.js"
+  ]
+}
